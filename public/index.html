@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Panel Restaurante</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Login Administrador</h1>
+<div class="form-box">
+  <input id="correo" placeholder="Correo">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<div id="panel" style="display:none;">
+  <h2>Bienvenido Administrador</h2>
+
+  <h3>Menú</h3>
+  <input id="nombre_plato" placeholder="Nombre del plato">
+  <input id="categoria" placeholder="Categoría">
+  <input id="precio" placeholder="Precio" type="number">
+  <button onclick="agregarPlato()">Agregar Plato</button>
+  <button onclick="cargarMenu()">Ver Menú</button>
+
+  <h3>Empleados</h3>
+  <input id="nombre_empleado" placeholder="Nombre">
+  <input id="puesto" placeholder="Puesto">
+  <input id="salario" placeholder="Salario" type="number">
+  <button onclick="agregarEmpleado()">Agregar Empleado</button>
+  <button onclick="cargarEmpleados()">Ver Empleados</button>
+
+  <h3>Resultado</h3>
+  <div id="resultado"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
